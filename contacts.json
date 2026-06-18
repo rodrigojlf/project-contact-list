@@ -1,0 +1,12 @@
+[
+  {"name": "Jo\u00e3o", "phone": "(81)9.9999-9999", "email": "joao@email.com", "favorite": false}, 
+  {"name": "Maria", "phone": "(81)9.9999-8888", "email": "maria@email.com", "favorite": true}, 
+  {"name": "Carlos", "phone": "(81)9.9999-7777", "email": "carlos@email.com", "favorite": true}, 
+  {"name": "Lucia", "phone": "(81)9.9999-6666", "email": "lucia@email.com", "favorite": false}, 
+  {"name": "Rafael", "phone": "(81)9.9999-5555", "email": "rafael@email.com", "favorite": true}, 
+  {"name": "Sofia", "phone": "(81)9.9999-4444", "email": "sofia@email.com", "favorite": true}, 
+  {"name": "Bruno", "phone": "(81)9.9999-3333", "email": "bruno@email.com", "favorite": true}, 
+  {"name": "Ana", "phone": "(81)9.9999-2222", "email": "ana@email.com", "favorite": false}, 
+  {"name": "Pedro", "phone": "(81)9.9999-1111", "email": "pedro@email.com", "favorite": true}, 
+  {"name": "Isabela", "phone": "(81)9.9999-0000", "email": "isabela@email.com", "favorite": false}
+]
